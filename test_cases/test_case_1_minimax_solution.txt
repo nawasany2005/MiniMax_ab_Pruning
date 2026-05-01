@@ -1,0 +1,14 @@
+node values:
+root: -8
+node_1: -8
+node_3: 20
+node_7: 20
+node_8: -10
+node_4: -8
+node_9: -8
+node_2: -10
+node_5: 8
+node_10: 8
+node_11: 6
+node_6: -10
+node_12: -10

@@ -1,0 +1,5 @@
+root value: -8
+removed nodes:
+node_18: 9
+node_23: inf
+node_25: -5

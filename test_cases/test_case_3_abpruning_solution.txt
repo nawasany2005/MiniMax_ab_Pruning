@@ -1,0 +1,11 @@
+root value: 3
+removed nodes:
+node_7: 3
+node_16: -3
+node_17: 3
+node_8: 8
+node_18: 8
+node_19: -2
+node_10: 1
+node_21: 1
+node_22: -2

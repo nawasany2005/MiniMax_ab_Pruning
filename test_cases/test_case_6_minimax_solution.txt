@@ -1,0 +1,5 @@
+node values:
+root: 6
+node_1: 12
+node_2: 6
+node_3: 14

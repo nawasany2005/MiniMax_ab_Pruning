@@ -1,0 +1,4 @@
+root value: 2
+removed nodes:
+node_11: 4
+node_12: 5

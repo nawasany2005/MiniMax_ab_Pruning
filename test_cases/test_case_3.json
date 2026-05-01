@@ -1,0 +1,30 @@
+{
+  "root": "root",
+  "depth": 4,
+  "maximizing_player": true,
+  "nodes": {
+    "root": { "children": ["node_1", "node_2", "node_3"] },
+    "node_1": { "children": ["node_4", "node_5"] },
+    "node_2": { "children": ["node_6", "node_7", "node_8"] },
+    "node_3": { "children": ["node_9", "node_10"] },
+    "node_4": { "children": ["node_11", "node_12"] },
+    "node_5": { "children": ["node_13", "node_14"] },
+    "node_6": { "children": ["node_15"] },
+    "node_7": { "children": ["node_16", "node_17"] },
+    "node_8": { "children": ["node_18", "node_19"] },
+    "node_9": { "children": ["node_20"] },
+    "node_10": { "children": ["node_21", "node_22"] },
+    "node_11": { "value": -3 },
+    "node_12": { "value": 4 },
+    "node_13": { "value": 3 },
+    "node_14": { "value": 2 },
+    "node_15": { "value": 2 },
+    "node_16": { "value": -3 },
+    "node_17": { "value": 3 },
+    "node_18": { "value": 8 },
+    "node_19": { "value": -2 },
+    "node_20": { "value": -1 },
+    "node_21": { "value": 1 },
+    "node_22": { "value": -2 }
+  }
+}

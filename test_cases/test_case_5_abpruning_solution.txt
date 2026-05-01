@@ -1,0 +1,21 @@
+root value: 5
+removed nodes:
+node_26: 10
+node_14: 0
+node_29: 13
+node_30: 0
+node_33: 1
+node_18: 0
+node_36: 0
+node_38: 7
+node_9: 5
+node_20: 5
+node_39: 5
+node_40: 6
+node_21: 2
+node_41: 2
+node_42: 3
+node_10: 9
+node_22: 9
+node_43: 9
+node_44: 11

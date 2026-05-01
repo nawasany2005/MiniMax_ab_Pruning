@@ -1,0 +1,20 @@
+{
+  "root": "root",
+  "depth": 3,
+  "maximizing_player": true,
+  "nodes": {
+    "root": { "children": ["node_1", "node_2", "node_3"] },
+    "node_1": { "children": ["node_4", "node_5", "node_6"] },
+    "node_2": { "children": ["node_7", "node_8", "node_9"] },
+    "node_3": { "children": ["node_10", "node_11", "node_12"] },
+    "node_4": { "value": 1 },
+    "node_5": { "value": 2 },
+    "node_6": { "value": -1 },
+    "node_7": { "value": 8 },
+    "node_8": { "value": 3 },
+    "node_9": { "value": 2 },
+    "node_10": { "value": 1 },
+    "node_11": { "value": 4 },
+    "node_12": { "value": 5 }
+  }
+}
