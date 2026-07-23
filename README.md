@@ -1,82 +1,76 @@
 # Minimax & Alpha-Beta Pruning
 
-A Python implementation of the **Minimax algorithm** and **Alpha-Beta Pruning** for adversarial search and decision-making in game-tree environments.
+A Python implementation of the **Minimax algorithm** and **Alpha-Beta Pruning** for adversarial search and game-tree decision making.
 
-The project demonstrates how an intelligent agent can evaluate a tree of possible future states, alternate between maximizing and minimizing players, determine the optimal root value, and improve search efficiency by pruning branches that cannot influence the final decision.
-
----
-
-## Project Overview
-
-Minimax is a classical Artificial Intelligence algorithm used for decision-making in competitive environments such as two-player games.
-
-The algorithm assumes that:
-
-- One player attempts to **maximize** the final score.
-- The opposing player attempts to **minimize** the final score.
-- Both players act optimally.
-
-The Minimax algorithm recursively explores the game tree and propagates values from terminal leaf nodes back toward the root.
-
-Alpha-Beta Pruning improves this process by avoiding the evaluation of branches that cannot affect the final Minimax decision.
-
-The project implements this logic using recursive Python functions and JSON-based game-tree inputs.
-
----
+The project demonstrates how an intelligent agent can evaluate possible future states, alternate between maximizing and minimizing players, determine the optimal root value, and improve search efficiency by pruning branches that cannot affect the final decision.
 
 ## Key Features
 
-- Recursive implementation of adversarial game-tree search
-- Support for alternating MAX and MIN levels
-- Minimax decision-making logic
+- Recursive Minimax game-tree search
 - Alpha-Beta Pruning optimization
-- Tracking of pruned branches and removed nodes
-- Recursive evaluation of pruned subtrees for reporting purposes
+- Alternating MAX and MIN decision levels
+- Tracking and reporting of pruned nodes
 - Support for positive and negative infinity values
 - JSON-based game-tree input
 - Command-line execution
-- Flexible support for different tree structures
 
----
+## How It Works
 
-## Minimax Algorithm
+Minimax recursively evaluates a game tree assuming both players make optimal decisions:
 
-The Minimax algorithm evaluates a game tree recursively.
+- **MAX nodes** select the highest available value.
+- **MIN nodes** select the lowest available value.
 
-At each level:
+Alpha-Beta Pruning improves the search by maintaining two bounds:
 
-- A **MAX node** selects the highest value among its children.
-- A **MIN node** selects the lowest value among its children.
+- **Alpha:** the best value currently available to the maximizing player
+- **Beta:** the best value currently available to the minimizing player
 
-The process continues until terminal leaf nodes are reached.
+When `alpha >= beta`, the remaining branches can no longer affect the final decision and are pruned.
 
-Their values are then propagated upward through the tree until the optimal value at the root node is determined.
+The implementation also uses `collect_removed_subtree()` to track and report the nodes skipped during pruning.
 
-The general decision process is:
+## Technologies & Concepts
 
-1. Start at the root node.
-2. Recursively explore each child.
-3. Alternate between maximizing and minimizing levels.
-4. Evaluate terminal leaf nodes.
-5. Propagate values upward.
-6. Select the optimal result assuming both players behave optimally.
+- Python
+- Artificial Intelligence
+- Minimax
+- Alpha-Beta Pruning
+- Adversarial Search
+- Recursive Algorithms
+- JSON Data Processing
+- Algorithm Design
 
-This provides the optimal decision but may require evaluating every node in the tree.
+## Running the Program
 
----
+The program accepts a JSON file representing a game tree.
 
-## Alpha-Beta Pruning
+Example command:
 
-Alpha-Beta Pruning improves Minimax by eliminating branches that cannot influence the final result.
+`python abpruning.py test_cases/test_case_1.json`
 
-Two values are maintained throughout the search:
+The program outputs:
 
-- **Alpha** — the best value currently available to the maximizing player.
-- **Beta** — the best value currently available to the minimizing player.
+- The calculated optimal value at the root node
+- The nodes removed from active evaluation through Alpha-Beta Pruning
 
-When the algorithm determines that continuing to explore a branch cannot improve the current decision, the remaining branch is pruned.
+## What I Learned
 
-For a MAX node, pruning occurs when:
+This project strengthened my understanding of:
 
-```text
-alpha >= beta
+- Recursive game-tree search
+- Adversarial AI decision making
+- Minimax implementation
+- Alpha-Beta search optimization
+- Managing alpha and beta bounds
+- Identifying branches that can safely be pruned
+- Processing configurable tree structures using JSON
+
+It demonstrated how an optimized search algorithm can produce the same optimal decision as a full Minimax search while avoiding unnecessary computation.
+
+## Author
+
+**Ahmed Al-Nawasany**  
+Bachelor of Computer Science  
+Specialisation in Artificial Intelligence  
+University of Adelaide
